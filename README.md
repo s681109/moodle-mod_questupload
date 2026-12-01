@@ -6,6 +6,8 @@ O módulo questupload permite construir quizzes (pesquisas) a partir de um
 variedade de tipos de perguntas. Foi originalmente baseado em phpESP e Open Source
 ferramenta de pesquisa.
 
+Esta é uma versão modificada do plugin Questionnaire(Enquete) para o LMS Moodle versões 4.4 e 4.5 que contem questão do tipo upload de arquivo.
+
 --------------------------------------------------------------------------------
 Developers Note:
 
